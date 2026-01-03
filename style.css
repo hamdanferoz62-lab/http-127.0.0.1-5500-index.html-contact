@@ -1,0 +1,83 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Header */
+.header {
+    background: linear-gradient(to right, #000, #333);
+    color: #fff;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.header h1 {
+    font-size: 40px;
+}
+
+.header p {
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    background: gold;
+    color: #000;
+    padding: 10px 25px;
+    text-decoration: none;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+/* Sections */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.about {
+    background: #f4f4f4;
+}
+
+.services {
+    background: #fff;
+}
+
+.service-box {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #f9f9f9;
+    padding: 20px;
+    width: 250px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Portfolio */
+.portfolio {
+    background: #f4f4f4;
+}
+
+.images img {
+    margin: 10px;
+    width: 250px;
+}
+
+/* Contact */
+.contact {
+    background: #222;
+    color: #fff;
+}
+
+/* Footer */
+footer {
+    background: #000;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+}
